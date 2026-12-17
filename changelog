@@ -1,4 +1,10 @@
 changelog
+v0.8.5-beta (2026-12-17)
+	Menübeschriftung und eigene deutsche und englische Sprachdateien für IPFire mit gettext.
+	Diagrammauswahl ohne Neuladen, Tagesansicht als Standard.
+	Installer mit Sicherung der Programmdateien und minütlichem fcron-Symlink.
+	SQLite-Datenbank und RRD-Historie bleiben bei Update und Deinstallation erhalten.
+
 v.0.8
 	erste Portierung für IPFire
 v.0.7
